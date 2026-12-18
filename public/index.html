@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=yes">
+<title>Unids — o jogo de cartas para todos</title>
+<meta name="description" content="Unids: jogo de cartas multiplayer com narração, chat de voz e feito para pessoas cegas e que enxergam jogarem juntas.">
+<meta name="theme-color" content="#1d1250">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Ir para o conteúdo</a>
+<div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<div id="liveNow" class="sr-only" role="alert" aria-live="assertive" aria-atomic="true"></div>
+<div id="bg" aria-hidden="true"></div>
+<main id="main" tabindex="-1">
+  <section id="screen-home" class="screen" hidden></section>
+  <section id="screen-lobby" class="screen" hidden></section>
+  <section id="screen-game" class="screen" hidden></section>
+</main>
+<div id="fx" aria-hidden="true"></div>
+<div id="toasts" role="status"></div>
+<div id="modal-root"></div>
+<div id="gesture-pad" hidden aria-hidden="true"></div>
+<noscript>O Unids precisa de JavaScript para funcionar.</noscript>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

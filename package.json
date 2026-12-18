@@ -1,0 +1,19 @@
+{
+  "name": "unids",
+  "version": "1.0.0",
+  "description": "Unids - jogo de cartas multiplayer acessível (PC e celular)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node tools/test-engine.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "selfsigned": "^2.4.1",
+    "ws": "^8.18.0"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
